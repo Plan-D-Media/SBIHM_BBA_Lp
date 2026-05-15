@@ -862,8 +862,8 @@ function closeBrochureModal() {
 
     // Trigger brochure PDF download
     const link = document.createElement('a');
-    link.href     = 'assets/campus/download.pdf';
-    link.download = 'SBIHM-Brochure-2026-27.pdf';
+    link.href     = 'assets/campus/bba_bca.pdf';
+    link.download = 'SBIHM-BBA-Brochure-2026-27.pdf';
     link.click();
 
     closeBrochureModal();
